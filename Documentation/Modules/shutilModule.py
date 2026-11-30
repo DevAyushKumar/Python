@@ -10,4 +10,6 @@ The following are some of the most commonly using functions in the shutil module
 
 -> shutil.copy(src,dst): This function copies the files located at src to a new location specified by dst. If the destination location already exists, the original file will be overwritten.
 
-->shutil.copy(src,dst): This function is similar to shutil.copy, but is also preserves more metadata about the original file, such as the '''
+->shutil.copy(src,dst): This function is similar to shutil.copy, but is also preserves more metadata about the original file, such as the 
+
+-> '''
