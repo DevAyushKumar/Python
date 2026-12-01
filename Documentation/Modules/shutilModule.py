@@ -12,4 +12,6 @@ The following are some of the most commonly using functions in the shutil module
 
 ->shutil.copy(src,dst): This function is similar to shutil.copy, but is also preserves more metadata about the original file, such as the 
 
+-> 
+
 -> '''
