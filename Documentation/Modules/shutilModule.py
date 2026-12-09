@@ -10,8 +10,12 @@ The following are some of the most commonly using functions in the shutil module
 
 -> shutil.copy(src,dst): This function copies the files located at src to a new location specified by dst. If the destination location already exists, the original file will be overwritten.
 
-->shutil.copy(src,dst): This function is similar to shutil.copy, but is also preserves more metadata about the original file, such as the 
+->shutil.copy2(src,dst): This function is similar to shutil.copy, but is also preserves more metadata about the original file, such as the timestamp.
 
--> shutil.move
+-> shutil.copytree(src, dst): This function recursively copies the directory located at src to new location specified by dst. If the destination located already exists, the original directory will be merged with it.
 
--> '''
+-> shutil.move(src, dst): This function moves the located at src to a new location speccified by dst. This function is equivalent to renaming a file in most cases.
+
+-> shutil.retree(src, dst): This function recursively deletes the directory located at path, along with all its contents. This function is similar to using the rm -rf command in a shell. 
+
+'''
