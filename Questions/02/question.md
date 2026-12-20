@@ -1,0 +1,1 @@
+Write a python program capable of greeting you good morning, good afternoon and good night

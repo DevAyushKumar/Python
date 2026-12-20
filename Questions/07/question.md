@@ -1,0 +1,1 @@
+Write a python program to clear the clutter

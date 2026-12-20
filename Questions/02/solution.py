@@ -1,4 +1,3 @@
-'''Write a python program capable of greeting you good morning, good afternoon and good night'''
 import time
 time1=int(time.strftime('%H'))
 name=input("Enter your username: ")
