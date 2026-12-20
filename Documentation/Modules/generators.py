@@ -31,4 +31,4 @@ Conclusion
 Generators in Python are a powerful tool for working with large or a complex data sets, allowing you to generate the values in a more efficient and memory friendly manner, as you don't have to generate all the values up front.
 
 Conclusion
-Generators in Python are as powerful tool for working with large or complexdata sets, allowing you to generate the values on-the-fly and store only what you need in memory, whether you are working with a large dataset, performing complex calculations or generating a sequence of values, generators are a must-have tool in your programming toolkit. So, if you haven't already, be sure to check how they can help you write better, more efficient code.'''
+Generators in Python are as powerful tool for working with large or complexdata sets, allowing you to generate the values on-the-fly and store only what you need in memory, whether you are working with a large dataset, performing complex calculations or generating a sequence of values, generators are a must-have tool in your programming toolkit. So, if you haven't already, be sure to check how they can help you write better, more efficient'''
